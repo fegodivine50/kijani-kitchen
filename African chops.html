@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- FontAwesome Icons Link -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="African chops.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kijani Kitchen</title>
+
+</head>
+
+<body>
+
+    <section class="hero" id="home">
+
+        <img src="African chops images.png/grilled-meat.png" alt="" class="hero-image">
+
+        <header>
+
+            <nav class="navbar">
+
+                <div class="logo">
+                    <h1>Kijani <span>Kitchen</span></h1>
+                </div>
+
+                <ul class="nav-links">
+
+                    <li><a href="#hero">Home</a></li>
+
+                    <li><a href="#about">About</a></li>
+
+                    <li><a href="#menu">Menu</a></li>
+
+                    <li><a href="#testimonials">Testimonials</a></li>
+
+                    <li><a href="#gallery">Gallery</a></li>
+
+                </ul>
+
+                <div class="nav-btn">
+                    <a href="#">Reserve Table</a>
+                </div>
+
+                <div class="hamburger">
+
+                    <span></span>
+
+                    <span></span>
+
+                    <span></span>
+
+                </div>
+
+            </nav>
+
+        </header>
+
+        <div class="hero-content">
+
+            <h2>
+                Taste of the Soul
+            </h2>
+
+            <p>
+                Rich flavors, smoky grills, and unforgettable
+                African dishes crafted with passion.
+            </p>
+
+            <a href="#" class="hero-btn">
+                Explore Menu
+            </a>
+
+        </div>
+
+    </section>
+
+    <script>
+
+        const hamburger = document.querySelector(".hamburger");
+
+        const navLinks = document.querySelector(".nav-links");
+
+        hamburger.addEventListener("click", () => {
+
+            navLinks.classList.toggle("active");
+
+            hamburger.classList.toggle("active");
+
+        });
+
+    </script>
+
+<!--------about section------->
+
+    <section class="about" id="about">
+
+        <div class="about-text">
+
+            <h2>Our Story</h2>
+            
+            <p>
+             At Kijani Kitchen, we honor the rich tapestry of African culinary heritage
+             , bringing bold flavors to life through time-honored traditions and modern refinement. 
+             From the irresistible aroma of our smoky grills to the perfect harmony of hand-selected spices,
+              every dish is a passionate celebration of culture, craft, and unforgettable taste.
+            </p>
+
+            <a href="" class="about-btn">
+                Discover More
+            </a>
+        </div>
+
+        <div class="about-image">
+            <img src="African chops images.png/about.png" alt="Jollof Rice">
+        </div>
+  </section>
+
+  <!--------menu section-------->
+    <section class="menu-section" id="menu">
+
+    <div class="menu-heading">
+        <h3>Our Signature Menu</h3>
+        <p>Crafted with authentic spices, fresh ingredients, and a modern culinary touch.</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <div class="menu-item-img">
+                <img src="African chops images.png/smoky jollof rice.png" alt="Smoky Jollof Rice">
+            </div>
+            <div class="menu-item-info">
+                <div class="menu-item-header">
+                    <h3>Smoky Jollof Rice</h3>
+                    <span class="price">$18</span>
+                </div>
+                <p>Authentic firewood-smoked Jollof served with sweet fried plantains and succulent grilled chicken</p>
+            </div>
+        </div> 
+        
+        <div class="menu-item">
+            <div class="menu-item-img">
+                <img src="African chops images.png/Signature Beef Suya.png" alt="Signature Beef Suya">
+            </div>
+            <div class="menu-item-info">
+                <div class="menu-item-header">
+                    <h3>Signature Beef Suya</h3>
+                    <span class="price">$15</span>
+                </div>
+                <p>Thinly sliced grilled beef rubbed with traditional, fiery Hausa yaji spice, served with onions.</p>
+            </div>
+        </div> 
+        
+        <div class="menu-item">
+            <div class="menu-item-img">
+                <img src="African chops images.png/Kijani Chops Platter.png" alt="Kijani Chops Platter">
+            </div>
+            <div class="menu-item-info">
+                <div class="menu-item-header">
+                    <h3>Kijani Chops Platter</h3>
+                    <span class="price">$22</span>
+                </div>
+                <p>A vibrant medley of golden puff-puff, crispy spring rolls, and savory peppered gizzard bites.</p>
+            </div>
+        </div> 
+
+        <div class="menu-item">
+            <div class="menu-item-img">
+                <img src="African chops images.png/Gourmet Egusi Soup.png" alt="Gourmet Egusi Soup">
+            </div>
+            <div class="menu-item-info">
+                <div class="menu-item-header">
+                    <h3>Gourmet Egusi Soup</h3>
+                    <span class="price">$20</span>
+                </div>
+                <p>Rich, textured melon seed soup cooked with spinach, palm oil, and assorted meats, served with pounded yam.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="menu-item-img">
+                <img src="African chops images.png/Grilled Croaker Fish.png" alt="Grilled Croaker Fish">
+            </div>
+            <div class="menu-item-info">
+                <div class="menu-item-header">
+                    <h3>Grilled Croaker Fish</h3>
+                    <span class="price">$25</span>
+                </div>
+                <p>Whole croaker fish slow-grilled over charcoal, slathered in spicy pepper sauce, served with roasted plantain (boli).</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="menu-item-img">
+                <img src="African chops images.png/Asaro Infusion.png" alt="Asaro Infusion">
+            </div>
+            <div class="menu-item-info">
+                <div class="menu-item-header">
+                    <h3>Asaro Infusion</h3>
+                    <span class="price">$16</span>
+                </div>
+                <p>Creamy, pottage yam porridge enriched with fresh vegetables, dried shrimp, and a drizzle of aromatic palm oil.</p>
+            </div>
+        </div>
+
+    </div> </section>
+
+
+<!------testimonials-------->
+
+<section class="testimonials-section" id="testimonials">
+
+    <div class="testimonials-heading">
+        <h3>What Our Guests Say</h3>
+        <p>Real reviews from real food lovers who experienced the magic of Kijani Kitchen.</p>
+    </div>
+
+    <div class="testimonials-grid">
+        <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">The Smoky Jollof Rice is an absolute masterpiece. 
+            It literally tastes like it came straight from a village firewood feast. Best African spot in town, hands down!"</p>
+            <div class="testimonial-user">
+                <h4>Chidi O.</h4>
+                <span>Verified Foodie</span>
+            </div>
+        </div>
+        
+        <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"That Signature Beef Suya brought tears to my eyes.
+             The yaji spice blend is completely authentic and packed with flavor. Exceptional service and gorgeous atmosphere!"</p>
+             <div class="testimonial-user">
+                <h4>Amara K.</h4>
+                <span>Local Guide</span>
+             </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Kijani Chops Platter is the perfect starter. 
+                The puff-puff was golden and pillowy, and the peppered gizzards had just the right kick. 10/10 recommendation."</p>
+            <div class="testimonial-user">
+                <h4>Tunde W.</h4>
+                <span>Chef & Critic</span>
+            </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The Gourmet Egusi Soup paired with pounded yam was incredibly rich and perfectly textured. 
+                Tastes exactly like home-cooked comfort food."</p>
+            <div class="testimonial-user">
+                <h4>Blessing N.</h4>
+                <span>Regular Guest</span>
+            </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Ordered the Grilled Croaker Fish and roasted plantain for date night. 
+                The charcoal flavor was deep, and the spicy pepper sauce was out of this world."</p>
+            <div class="testimonial-user">
+                <h4>Femi A.</h4>
+                <span>Dinner Guest</span>
+            </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The Asaro Infusion is a sleeper hit! Creamy yam porridge with a perfect touch of palm oil and vegetables. Cozy, warm, and highly satisfying."</p>
+            <div class="testimonial-user">
+                <h4>Somto Y.</h4>
+                <span>Food Blogger</span>
+            </div>
+        </div>
+    </div> </section>
+
+<!------------Gallary---------->
+<section class="gallery-section" id="gallery">
+    <div class="gallery-heading">
+        <h3>Captured Moments</h3>
+        <p>A glimpse into the kitchen, the culture, and the vibrant flavors of Kijani.</p>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="African chops images.png/Sizzling Jollof Cooking.png">
+        </div>
+
+        <div class="gallery-item">
+            <img src="African chops images.png/Plating fresh Beef Suya.png">
+        </div>
+
+        <div class="gallery-item">
+            <img src="African chops images.png/Kijani Kitchen Interior.png">
+        </div>
+
+        <div class="gallery-item">
+            <img src="African chops images.png/Signature African Cocktails.png">
+        </div>
+
+        <div class="gallery-item">
+            <img src="African chops images.png/Chef preparing Pounded Yam.png">
+        </div>
+
+    </div>
+</section>
+
+
+<!-------footer-------->
+
+<footer class="main-footer">
+    <div class="footer-container">
+
+
+        <div class="footer-column brand-col">
+            <h2>Kijani<span>Kitchen</span></h2>
+            <p>Experience the modern evolution of traditional African flavors. Crafted with passion, served with luxury.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h4>Explore</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Opening Hours</h4>
+            <ul>
+                <li><span>Mon - Thu:</span> 4:00 PM - 10:00 PM</li>
+                <li><span>Fri - Sat:</span> 1:00 PM - 11:30 PM</li>
+                <li><span>Sunday:</span> 1:00 PM - 9:00 PM</li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Find Us</h4>
+            <p>12 Luxury Dine Boulevard,<br>Lekki Phase 1, Lagos</p>
+            <p class="contact-info">res@kijanikitchen.com<br>+234 803 123 4567</p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+
+</html>
